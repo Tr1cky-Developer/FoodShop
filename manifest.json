@@ -1,0 +1,11 @@
+{
+	"short_name": "Food App",
+	"name": "Create React App Sample",
+	"icons": [
+		{
+			"src": "cheeseburger-96.png",
+			"sizes": "96x96",
+			"type": "image/png"
+		}
+	]
+}

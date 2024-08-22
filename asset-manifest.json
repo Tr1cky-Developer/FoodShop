@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FoodShop/static/css/main.d264dd12.css",
+    "main.js": "/FoodShop/static/js/main.3228446c.js",
+    "index.html": "/FoodShop/index.html",
+    "main.d264dd12.css.map": "/FoodShop/static/css/main.d264dd12.css.map",
+    "main.3228446c.js.map": "/FoodShop/static/js/main.3228446c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d264dd12.css",
+    "static/js/main.3228446c.js"
+  ]
+}

@@ -1,13 +1,143 @@
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+	margin: 0;
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+		'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+		sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+nav {
+	padding: 0 1rem;
+}
+
+.content {
+	min-height: calc(100vh - 70px - 64px);
+	padding: 1.5rem 0;
+}
+
+.list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 1rem;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+}
+
+.card-conent {
+	flex-grow: 1;
+}
+
+img,
+iframe {
+	max-width: 100%;
+}
+
+.row {
+	text-align: center;
+}
+
+iframe {
+	width: 600px;
+	height: 350px;
+	border: none;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	display: inline-block; /* Allows the margin auto to work */
+}
+
+/* Общие стили */
+
+a {
+	text-decoration: none;
+	color: #fff;
+}
+
+a:hover {
+	color: rgb(14, 86, 154);
+}
+
+.brand-logo {
+	font-size: 1.8rem;
+	font-weight: bold;
+}
+
+main.container {
+	padding: 20px;
+	background-color: #ffffff;
+	margin-top: 20px;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recipe img {
+	max-width: 100%;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.recipe h1 {
+	font-size: 2.5rem;
+	color: #3e2723;
+	text-align: center;
+}
+
+.recipe h6 {
+	font-size: 1.2rem;
+	color: #757575;
+	margin-bottom: 10px;
+	text-align: center;
+}
+
+.recipe p {
+	line-height: 1.6;
+	font-size: 1rem;
+	color: #424242;
+}
+
+table.centered {
+	width: 100%;
+	margin-top: 20px;
+	border-collapse: collapse;
+}
+
+table.centered th,
+table.centered td {
+	padding: 12px;
+	border: 1px solid #ddd;
+}
+
+table.centered th {
+	background-color: #3e2723;
+	color: #fff;
+}
+
+table.centered td {
+	text-align: center;
+}
+
+.row h5 {
+	color: #3e2723;
+	text-align: center;
+}
+
+/* Футер */
+footer.page-footer {
+	background-color: #616161;
+	color: #bdbdbd;
+	padding: 20px 0;
+}
+
+footer a.grey-text.text-lighten-4 {
+	color: #ffeb3b;
+}
+
+footer a.grey-text.text-lighten-4:hover {
+	color: #ffeb3b;
 }
